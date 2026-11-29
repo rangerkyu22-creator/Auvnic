@@ -1332,7 +1332,7 @@ public class MainActivity extends Activity {
             else if (favs.contains(s.key)) iHeart(c, x0 + rw - 0.5f * u, y + rh / 2f - 0.05f * u, 0.5f * u, ACC[accent][1], true);
             regClip(id, 0, y, W, rh);
         }
-
+    }
         // ---------- beranda ----------
         void drawHome(Canvas c) {
             float x0 = 0.6f * u, cw = W - 1.2f * u;
