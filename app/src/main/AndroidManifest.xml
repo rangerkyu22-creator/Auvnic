@@ -8,7 +8,7 @@
 
     <application
         android:label="auvnic"
-        android:icon="android:icon="@mipmap/ic_launcher"
+        android:icon=android:icon="@mipmap/ic_launcher"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
 
         <activity
