@@ -50,7 +50,9 @@ public class MainActivity extends Activity {
 
     static final int RQ_PERM = 7, RQ_POST = 8, RQ_IMPORT = 11;
     MusicView mv;
-
+float u = 1f; 
+int WHITE = 0xFFFFFFFF; 
+int LEFT = 0;
     String audioPerm() {
         return Build.VERSION.SDK_INT >= 33 ? "android.permission.READ_MEDIA_AUDIO"
                 : "android.permission.READ_EXTERNAL_STORAGE";
