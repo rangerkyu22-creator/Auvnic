@@ -1662,7 +1662,7 @@ public class MainActivity extends Activity {
             }
             if (expanded && now > expandUntil) expanded = false;
             float tgt = (expanded || now < peekUntil) ? 1f : 0f;
-            exF += (tgt - exF) * Math.min(1f, dt * 9f);
+            exf += (tgt - exF) * Math.min(1f, dt * 9f);
 
             Song s = curSong;
             float wC = W * 0.46f, hC = 1.3f * u, wE = W - 0.8f * u, hE = 3.7f * u;
@@ -1678,7 +1678,7 @@ public class MainActivity extends Activity {
                 c.drawLine(x + r, y + 1.5f, x + w - r, y + 1.5f, p);
             }
 
-            float a1 = (1f - exF) * islandA;
+            float a1 = (1f - exf) * islandA;
             if (a1 > 0.04f) {
                 float cyC = y + hC / 2f;
                 fil(al(s.c1, a1));
@@ -1686,12 +1686,12 @@ public class MainActivity extends Activity {
                 marquee(c, s.title, x + 1.35f * u, cyC + 0.15f * u, w - 1.35f * u - 1.9f * u, 0.4f * u, al(WHITE, a1), 1);
                 eq(c, x + w - 1.5f * u, cyC + 0.3f * u, 0.85f * u, 0.6f * u, 4, ACC[accent][1], playing, a1);
             }
-            float a2 = exF * exF * islandA;
+            float a2 = exf * exf * islandA;
             if (a2 > 0.05f) {
                 gradRect(c, x + 0.55f * u, y + 0.55f * u, 1.5f * u, 1.5f * u, 0.4f * u, al(s.c1, a2), al(s.c2, a2), true);
-                float tx = x + 2.35f * u, tmax = w - 2.35f * u - 2.2f * u;
+                float posX = x + 2.35f * u, tmax = w - 2.35f * u - 2.2f * u;
                 marquee(c, s.title, tx, y + 1.15f * u, tmax, 0.5f * u, al(WHITE, a2), 2);
-                txt(c, fit(s.artist, 0.36f * u, 0, tmax), tx, y + 1.75f * u, 0.36f * u, al(TXT2, a2), LEFT, 0);
+                txt(c, fit(s.artist, 0.36f * u, 0, tmax), posX, y + 1.75f * u, 0.36f * u, al(TXT2, a2), LEFT, 0);
                 eq(c, x + w - 1.6f * u, y + 1.8f * u, 0.9f * u, 0.8f * u, 4, ACC[accent][1], playing, a2);
                 int d = MusicService.dur();
                 float fr = d > 0 ? clamp01(MusicService.pos() / (float) d) : 0f;
@@ -1713,4 +1713,4 @@ public class MainActivity extends Activity {
                 }
             }
         }
-                             }
+                             
