@@ -1708,9 +1708,9 @@ public class MainActivity extends Activity {
                 if (exF > 0.7f) {
                     float cy2 = y + 3.05f * u, cx2 = x + w / 2f;
                     reg(71, cx2 - 2.4f * u, cy2 - 0.6f * u, 1.4f * u, 1.2f * u);
-                    reg(72, cx2 - 0.7f * u, cy2 - 0.6f * u, 1.4f * u, 1.2f * u);
+                 reg(72, cx2 - 0.7f * u, cy2 - 0.6f * u, 1.4f * u, 1.2f * u);
                     reg(73, cx2 + 1.0f * u, cy2 - 0.6f * u, 1.4f * u, 1.2f * u);
-                }
+                 }
             }
         }
-                             
+                        }
